@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   probe:
-    uses: 32sqd/.github/.github/workflows/worktree-hygiene-report.yml@212c2072abc51074d7a8622bdfd26b2d1b6f4cb6
+    uses: 32sqd/.github/.github/workflows/worktree-hygiene-report.yml@main
     with:
       enforce: false
